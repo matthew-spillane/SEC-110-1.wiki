@@ -1,0 +1,5 @@
+In this lab, I created 3 networks consisting of a PC, switch, and router. I then connected all the routers to each other. I could test that the networks were connected by pinging the other computers in the networks. If I received a ping back, it meant the networks were connected. 
+
+In this Lab, we were introduced to RIP, an option in the router that advertises an IP address that you configure. We also looked at serial connections. We used these to create connections between the routers. To connect the routers using a serial cable, we needed to add a new module to the back of each router so that the cable could connect. 
+
+In this lab, I ran into some issues with the networks not being able to ping each other. To solve this, I went into each network and PC on the networks and tried to see if there was anything wrong. I found out that I had not put a default gateway into the PC, therefore it would not ping to other devices.
